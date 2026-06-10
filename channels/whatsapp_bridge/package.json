@@ -6,7 +6,7 @@
   "main": "bridge.js",
   "private": true,
   "dependencies": {
-    "@whiskeysockets/baileys": "^6.7.16",
+    "@whiskeysockets/baileys": "^6.7.22",
     "@hapi/boom": "^10.0.1",
     "pino": "^9.6.0"
   },
